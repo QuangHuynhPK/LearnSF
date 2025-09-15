@@ -1,0 +1,14 @@
+{
+  "records": [
+    { "attributes": { "type": "Customer", "referenceId": "Acc1" }, "Name": "Nguyen Van A" },
+    { "attributes": { "type": "Customer", "referenceId": "Acc2" }, "Name": "Tran Thi B" },
+    { "attributes": { "type": "Customer", "referenceId": "Acc3" }, "Name": "Le Van C" },
+    { "attributes": { "type": "Customer", "referenceId": "Acc4" }, "Name": "Pham Thi D" },
+    { "attributes": { "type": "Customer", "referenceId": "Acc5" }, "Name": "Hoang Van E" },
+    { "attributes": { "type": "Customer", "referenceId": "Acc6" }, "Name": "Dang Thi F" },
+    { "attributes": { "type": "Customer", "referenceId": "Acc7" }, "Name": "Vu Van G" },
+    { "attributes": { "type": "Customer", "referenceId": "Acc8" }, "Name": "Do Thi H" },
+    { "attributes": { "type": "Customer", "referenceId": "Acc9" }, "Name": "Bui Van I" },
+    { "attributes": { "type": "Customer", "referenceId": "Acc10" }, "Name": "Ngo Thi K" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "attributes": { "type": "Order__c", "referenceId": "Ord1" },
+      "Customer__c": "@Acc1",
+      "Figure__c": "@Fig1",
+      "Quantity__c": 2,
+      "Order_Date__c": "2023-09-01",
+      "Total_Price__c": 100
+    },
+    {
+      "attributes": { "type": "Order__c", "referenceId": "Ord2" },
+      "Customer__c": "@Acc5",
+      "Figure__c": "@Fig6",
+      "Quantity__c": 1,
+      "Order_Date__c": "2025-09-05",
+      "Total_Price__c": 60
+    },
+    {
+      "attributes": { "type": "Order__c", "referenceId": "Ord3" },
+      "Customer__c": "@Acc3",
+      "Figure__c": "@Fig3",
+      "Quantity__c": 3,
+      "Order_Date__c": "2025-09-10",
+      "Total_Price__c": 165
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+// Select
+SELECT Id, Name FROM Customer
+
+SELECT Id, Name, Price__c, Anime__c, Total_Sold__c FROM Figure__c
+
+SELECT Id, Name FROM Anime__c
+
+SELECT Id, Name, Customer__c, Figure__c, Quantity__c, Total_Price__c, Order_Date__c FROM Order__c
+
+SELECT Id, Name, Quantity__c, Total_Price__c, Order_Date__c,
+       Customer__r.Name,
+       Figure__r.Name
+FROM Order__c
+
+SELECT Id, Name, Price__c, Anime__r.Name FROM Figure__c
+
+// Where
+SELECT Id, Quantity__c, Total_Price__c, Order_Date__c
+FROM Order__c
+WHERE Customer__r.Name = 'Nguyen Van A'
+
+SELECT Id, Customer__r.Name, Order_Date__c, Quantity__c
+FROM Order__c
+WHERE Order_Date__c >= 2025-01-01 AND Order_Date__c <= 2025-12-31
+
+// Order
+SELECT Id, Name, Total_Sold__c
+FROM Figure__c
+ORDER BY Total_Sold__c DESC
+
+// Sum
+SELECT Customer__c, SUM(Quantity__c) totalQty
+FROM Order__c
+GROUP BY Customer__c
+
+SELECT Figure__r.Name, SUM(Total_Price__c) totalRevenue
+FROM Order__c
+GROUP BY Figure__r.Name
+
+SELECT Customer__r.Name, COUNT(Id) orderCount
+FROM Order__c
+GROUP BY Customer__r.Name
+ORDER BY COUNT(Id) DESC
+
+// Test
+SELECT SUM(Quantity__c) totalQty
+FROM Order__c
+WHERE Customer__c = '0o6gL0000001GFfQAM'
+AND Order_Date__c >= 2025-01-01
+AND Order_Date__c <= 2025-12-31
+
+SELECT Name, (SELECT Quantity__c FROM Orders__r) FROM Customer

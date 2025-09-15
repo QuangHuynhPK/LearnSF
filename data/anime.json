@@ -1,0 +1,12 @@
+{
+  "records": [
+    {
+      "attributes": { "type": "Anime__c", "referenceId": "NarutoRef" },
+      "Name": "Naruto"
+    },
+    {
+      "attributes": { "type": "Anime__c", "referenceId": "OnePieceRef" },
+      "Name": "One Piece"
+    }
+  ]
+}

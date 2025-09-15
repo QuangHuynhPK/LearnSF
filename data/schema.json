@@ -1,0 +1,23 @@
+[
+  {
+    "sobject": "Anime__c",
+    "saveRefs": true,
+    "files": ["anime.json"]
+  },
+  {
+    "sobject": "Figure__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": ["figure.json"]
+  },
+  {
+    "sobject": "Customer",
+    "saveRefs": true,
+    "files": ["customer.json"]
+  },
+  {
+    "sobject": "Order__c",
+    "resolveRefs": true,
+    "files": ["order.json"]
+  }
+]

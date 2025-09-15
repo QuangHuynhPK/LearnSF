@@ -1,0 +1,52 @@
+{
+  "records": [
+    {
+      "attributes": { "type": "Figure__c", "referenceId": "Fig1" },
+      "Name": "Naruto Uzumaki",
+      "Price__c": 50,
+      "Anime__c": "@NarutoRef"
+    },
+    {
+      "attributes": { "type": "Figure__c", "referenceId": "Fig2" },
+      "Name": "Sasuke Uchiha",
+      "Price__c": 60,
+      "Anime__c": "@NarutoRef"
+    },
+    {
+      "attributes": { "type": "Figure__c", "referenceId": "Fig3" },
+      "Name": "Kakashi Hatake",
+      "Price__c": 55,
+      "Anime__c": "@NarutoRef"
+    },
+    {
+      "attributes": { "type": "Figure__c", "referenceId": "Fig4" },
+      "Name": "Itachi Uchiha",
+      "Price__c": 70,
+      "Anime__c": "@NarutoRef"
+    },
+    {
+      "attributes": { "type": "Figure__c", "referenceId": "Fig5" },
+      "Name": "Luffy",
+      "Price__c": 45,
+      "Anime__c": "@OnePieceRef"
+    },
+    {
+      "attributes": { "type": "Figure__c", "referenceId": "Fig6" },
+      "Name": "Zoro",
+      "Price__c": 60,
+      "Anime__c": "@OnePieceRef"
+    },
+    {
+      "attributes": { "type": "Figure__c", "referenceId": "Fig7" },
+      "Name": "Sanji",
+      "Price__c": 50,
+      "Anime__c": "@OnePieceRef"
+    },
+    {
+      "attributes": { "type": "Figure__c", "referenceId": "Fig8" },
+      "Name": "Nami",
+      "Price__c": 40,
+      "Anime__c": "@OnePieceRef"
+    }
+  ]
+}
